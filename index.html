@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=30e2d20d-de83-42b7-a097-b295df71ab34
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Golden Triangle Travel — Tours &amp; Trips from Aqaba</title>
+<meta name="description" content="Day tours and multi-day trips from Aqaba: Wadi Rum, Petra, the Dead Sea and the Red Sea. English-speaking guides, private cars, fair prices.">
+<meta property="og:title" content="Golden Triangle Travel — Tours from Aqaba">
+<meta property="og:description" content="Wadi Rum, Petra, the Dead Sea and the Red Sea, arranged from Aqaba.">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23123b34'/%3E%3Ctext x='16' y='23' font-size='14' text-anchor='middle' fill='%23d99a2b' font-family='Georgia'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Karla:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--sand:#f4ede1;--paper:#fffdf8;--green:#123b34;--green2:#0d2d28;--saffron:#d3902a;--soft:#6d675c;--line:#e3d9c6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--sand);color:var(--green);font-family:Karla,system-ui,sans-serif;font-weight:400;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.serif{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.08}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1200px,90vw);margin:0 auto}
+header{position:sticky;top:0;z-index:50;background:rgba(244,237,225,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding:16px 0;gap:20px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .mark{width:40px;height:40px;border-radius:50%;background:var(--green);color:var(--saffron);display:grid;place-items:center;font-family:Marcellus,serif;font-size:18px}
+.logo b{font-family:Marcellus,serif;font-size:20px;letter-spacing:.06em;display:block}
+.logo small{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--soft)}
+nav{display:flex;gap:26px;font-size:14px;color:var(--soft)}
+nav a:hover{color:var(--green)}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:4px;font-size:14px;font-weight:500;transition:.25s}
+.btn-main{background:var(--green);color:var(--sand)}
+.btn-main:hover{background:var(--saffron);color:#2a1a02;transform:translateY(-1px)}
+.btn-line{border:1px solid rgba(244,237,225,.5);color:var(--sand)}
+.btn-line:hover{background:rgba(244,237,225,.12)}
+.hero{position:relative;min-height:88vh;display:flex;align-items:center;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,32,28,.9) 0%,rgba(9,32,28,.6) 48%,rgba(9,32,28,.15) 100%)}
+.hero .wrap{position:relative;z-index:2;color:var(--sand);padding:90px 0}
+.kick{font-size:11.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--saffron);margin-bottom:20px}
+.hero h1{font-size:clamp(44px,6.6vw,86px);max-width:15ch}
+.hero h1 em{font-style:italic;color:#f0c98a}
+.hero p{max-width:46ch;margin:24px 0 32px;font-size:16.5px;line-height:1.8;color:#dfe7de}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.facts{background:var(--green);color:#d7e4dd}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:26px 0}
+.facts div{font-size:13px;letter-spacing:.04em;display:flex;gap:10px;align-items:center}
+.facts b{font-family:Marcellus,serif;font-size:20px;color:var(--saffron)}
+section{padding:96px 0}
+h2{font-size:clamp(34px,4.6vw,58px);margin-bottom:20px}
+h2 em{font-style:italic;color:var(--saffron)}
+.lead{max-width:56ch;font-size:15.5px;line-height:1.85;color:var(--soft)}
+.tours{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:46px}
+.tour{background:var(--paper);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;transition:.3s}
+.tour:hover{transform:translateY(-5px);box-shadow:0 24px 50px rgba(18,59,52,.1)}
+.tour img{aspect-ratio:16/10;object-fit:cover}
+.tour .body{padding:26px;display:flex;flex-direction:column;flex:1}
+.tour .meta{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--saffron);margin-bottom:10px}
+.tour h3{font-size:24px;margin-bottom:10px}
+.tour p{font-size:14px;line-height:1.75;color:var(--soft);margin-bottom:18px}
+.tour .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:16px}
+.tour .price{font-family:Marcellus,serif;font-size:22px;color:var(--green)}
+.tour .price small{font-family:Karla,sans-serif;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--soft);display:block}
+.tour .go{font-size:13px;color:var(--saffron);border-bottom:1px solid var(--saffron);padding-bottom:2px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.split img{aspect-ratio:4/3.4;object-fit:cover;border-radius:6px}
+.split p{font-size:15.5px;line-height:1.9;color:var(--soft);margin-bottom:16px}
+.timeline{list-style:none;margin-top:44px;border-left:2px solid var(--line);padding-left:28px}
+.timeline li{position:relative;padding:0 0 26px 0}
+.timeline li::before{content:"";position:absolute;left:-35px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--saffron);border:2px solid var(--sand)}
+.timeline b{display:block;font-family:Marcellus,serif;font-size:19px;margin-bottom:5px}
+.timeline span{font-size:14px;line-height:1.7;color:var(--soft)}
+.rev{background:var(--green);color:var(--sand)}
+.rev .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:44px}
+.rev .item p{font-family:Marcellus,serif;font-size:19px;line-height:1.6;font-style:italic}
+.rev .item span{display:block;margin-top:16px;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:#9fbdb2}
+.book{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:56px;display:grid;grid-template-columns:1.2fr auto;gap:34px;align-items:center}
+.book h2{margin-bottom:10px}
+.book p{font-size:15px;line-height:1.8;color:var(--soft);max-width:46ch}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:44px}
+.info h4{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--saffron);margin-bottom:10px}
+.info p{font-size:14.5px;line-height:1.9;color:var(--soft)}
+footer{border-top:1px solid var(--line);padding:30px 0;font-size:12.5px;color:var(--soft)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(22px);transition:.9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+ .tours,.split,.rev .grid,.book,.info{grid-template-columns:1fr;gap:30px}
+ .facts .wrap{grid-template-columns:1fr 1fr}
+ nav{display:none}
+ section{padding:64px 0}
+ .book{padding:32px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="mark">GT</span><span><b>Golden Triangle</b><small>Travel &middot; Aqaba</small></span></a>
+    <nav><a href="#tours">Tours</a><a href="#about">About</a><a href="#plan">How it works</a><a href="#book">Book</a></nav>
+    <a class="btn btn-main" href="https://wa.me/962790000000?text=Hello%20Golden%20Triangle%2C%20I%27d%20like%20to%20plan%20a%20trip">Plan my trip</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <img src="img/hero.jpg" alt="Jeep on the dunes at sunset">
+  <div class="wrap">
+    <div class="kick">Aqaba &middot; Wadi Rum &middot; Petra &middot; Dead Sea</div>
+    <h1>Jordan in <em>three days</em>, from Aqaba.</h1>
+    <p>We are a small agency in Aqaba that arranges the trips people actually take: Wadi Rum at sunset, Petra before the buses arrive, the Dead Sea on the way back. Private cars, English-speaking guides, no shopping stops.</p>
+    <div class="cta">
+      <a class="btn btn-main" href="https://wa.me/962790000000?text=Hello%20Golden%20Triangle%2C%20I%27d%20like%20to%20plan%20a%20trip">Plan on WhatsApp</a>
+      <a class="btn btn-line" href="#tours">See tours</a>
+    </div>
+  </div>
+</section>
+
+<div class="facts"><div class="wrap">
+  <div><b>1</b>day or 10, your call</div>
+  <div><b>Private</b>car and guide</div>
+  <div><b>EN / AR</b>and French on request</div>
+  <div><b>No</b>shopping stops</div>
+</div></div>
+
+<section id="tours">
+  <div class="wrap">
+    <div class="kick">Tours</div>
+    <h2>Where we <em>take you</em></h2>
+    <p class="lead">Prices are per person in Jordanian dinars, based on two travellers. Entrance fees are included unless stated. Everything can be shortened or combined.</p>
+    <div class="tours">
+      <div class="tour reveal">
+        <img src="img/g1.jpg" alt="Wadi Rum dunes">
+        <div class="body">
+          <div class="meta">Full day &middot; 4x4</div>
+          <h3>Wadi Rum sunset</h3>
+          <p>Pick-up in Aqaba, two hours in a Bedouin 4x4 through the valleys, tea with a local family, sunset from the dunes, back by 21:00.</p>
+          <div class="foot"><div class="price">85 <small>per person</small></div><a class="go" href="https://wa.me/962790000000?text=Wadi%20Rum%20sunset%20tour%20please">Book</a></div>
+        </div>
+      </div>
+      <div class="tour reveal">
+        <img src="img/g5.jpg" alt="Desert landscape">
+        <div class="body">
+          <div class="meta">Full day &middot; 06:00 start</div>
+          <h3>Petra, early</h3>
+          <p>Leave before the tour buses, walk the Siq as the light comes in, three hours with a guide inside, lunch in Wadi Musa.</p>
+          <div class="foot"><div class="price">140 <small>per person</small></div><a class="go" href="https://wa.me/962790000000?text=Petra%20day%20tour%20please">Book</a></div>
+        </div>
+      </div>
+      <div class="tour reveal">
+        <img src="img/g2.jpg" alt="Turquoise sea and beach">
+        <div class="body">
+          <div class="meta">Half day &middot; boat</div>
+          <h3>Red Sea &amp; snorkelling</h3>
+          <p>Boat from the Aqaba marina, two snorkel stops on the reef, lunch on board, back for the afternoon.</p>
+          <div class="foot"><div class="price">45 <small>per person</small></div><a class="go" href="https://wa.me/962790000000?text=Red%20Sea%20snorkelling%20trip%20please">Book</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" style="padding-top:0">
+  <div class="wrap split">
+    <img class="reveal" src="img/about.jpg" alt="Jeeps crossing the desert">
+    <div class="reveal">
+      <div class="kick">About us</div>
+      <h2>Local, and <em>reachable</em></h2>
+      <p>Golden Triangle is run by two brothers from Aqaba, Fadi and Samer. We do not subcontract to a big operator and we do not sell you a package you did not ask for.</p>
+      <p>When you message us, one of us answers. If the weather turns, or Petra is busier than expected, we change the plan and tell you why before you pay for anything.</p>
+      <a class="btn btn-main" href="https://wa.me/962790000000?text=Hello%20Golden%20Triangle%2C%20I%27d%20like%20to%20plan%20a%20trip">Talk to us</a>
+    </div>
+  </div>
+</section>
+
+<section id="plan" style="padding-top:0">
+  <div class="wrap">
+    <div class="kick">How it works</div>
+    <h2>Three messages, <em>one plan</em></h2>
+    <ul class="timeline">
+      <li><b>You tell us your dates</b><span>How many days you have, how many people, and what you most want to see. A photo of your flight times is enough.</span></li>
+      <li><b>We send a plan and a price</b><span>A written itinerary with times, the car, the guide and the total cost. No deposit until you are happy with it.</span></li>
+      <li><b>We pick you up</b><span>From your hotel, the airport or the ferry. The same guide stays with you for the whole trip.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="rev">
+  <div class="wrap">
+    <div class="kick">Travellers</div>
+    <h2 style="color:var(--sand)">What people <em>tell us</em></h2>
+    <div class="grid">
+      <div class="item reveal"><p>&ldquo;We had two days and wanted both Petra and Wadi Rum. They made it work without either feeling rushed.&rdquo;</p><span>Anna &middot; Sweden</span></div>
+      <div class="item reveal"><p>&ldquo;Our guide grew up in Wadi Rum. It was like being shown around by a friend.&rdquo;</p><span>Marc &middot; France</span></div>
+      <div class="item reveal"><p>&ldquo;Answered every WhatsApp message within minutes, even at 11pm.&rdquo;</p><span>Reem &middot; Dubai</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="book">
+  <div class="wrap">
+    <div class="book reveal">
+      <div>
+        <div class="kick">Booking</div>
+        <h2>Tell us your dates</h2>
+        <p>Message us with your arrival and departure, and what you want to see. We reply the same day with a plan and a price in writing.</p>
+      </div>
+      <a class="btn btn-main" href="https://wa.me/962790000000?text=Hello%20Golden%20Triangle%2C%20I%27d%20like%20to%20plan%20a%20trip">Plan on WhatsApp</a>
+    </div>
+    <div class="info">
+      <div><h4>Office</h4><p>Al-Nahda Street, next to the Aqaba Visitors Centre<br>Aqaba 77110, Jordan</p></div>
+      <div><h4>Hours</h4><p>Saturday &ndash; Thursday 9:00 &ndash; 20:00<br>Friday 10:00 &ndash; 18:00</p></div>
+      <div><h4>Contact</h4><p>+962 79 000 0000<br>trips@goldentriangle.example</p></div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>&copy; 2026 Golden Triangle Travel &middot; Aqaba</span><span>Demo website designed by Jason Sami &middot; placeholder details</span></div></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%3*70)+'ms';io.observe(el)});
+</script>
+</body>
+</html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="30e2d20d-de83-42b7-a097-b295df71ab34" data-app-host="app.netlify.com" data-account-tier="free"></script>
